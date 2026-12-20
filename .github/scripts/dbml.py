@@ -18,7 +18,7 @@ print('Project "' + project_name + '" {')
 print('  database_type: "' + re.sub(r'\"', '',
                                     catalog.crawlInfo.databaseVersion.toString()) + '"')
 print("  Note: '''")
-print(catalog.crawlInfo)
+print(crawl_info.header())
 print("  '''")
 print("}")
 
